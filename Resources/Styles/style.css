@@ -1,0 +1,154 @@
+body{
+    padding:0;
+    margin: 0;
+    font-family: Helvetica;
+    font-size:22px;
+    color:seashell;
+    background-color: black;
+    opacity: .9;
+}
+
+/*--- Content Styling ---- */
+content{
+    display:flex;
+    width:100%;
+    max-width:1200px;
+    margin:0 auto;
+    flex-wrap: wrap;
+    justify-content:center;
+    align-items:center;
+
+}
+
+
+
+/* --- Header Styling ----- */
+
+header {
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid seashell;
+    /*Making header stick on top */
+    position: sticky;
+    top:0;
+    width:100%;
+    height: 50px;
+    padding:10px;    
+}
+.logo img{
+   height: 50px; 
+   padding: 20px;
+}
+ul li {
+    display: inline-block;
+    padding-left: 15px;
+    padding-right:30px;
+}
+li:hover{
+    transform:scale(1.2);
+}
+
+a {
+    color:seashell;
+}
+a:hover{
+    color: brown;
+}
+/*-----Banner Styling -----*/
+.banner {
+    width:1200px;
+    height:700px;
+    background-image:url("../Images/img-mission-background.jpg");
+    display: flex;
+    margin-top:50px;
+    align-items: center;
+    justify-content: center;;
+}
+.titlebox{
+    width:1200px;
+    background: black;
+    text-align: center;
+
+}
+
+
+
+
+
+
+
+
+/*----- Content1 Styling ----*/
+
+.content1{
+    width:1000px;
+    
+}
+.content1 h2, .content1 p {
+    text-align: center;
+}
+.conCon {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin:10px;
+    
+    
+
+}
+.imgCon{
+    width:300px;
+    margin-left: 25px;
+    
+}
+
+.imgCon img{
+    max-width: 300px;
+    max-height: 200px;
+    display: block;
+
+    
+}
+.imgCon p {
+    margin: 10px;
+}
+/*------ Section 3 Locations ---- */
+.locations {
+    width:1200px;
+    height:500px;
+    background-image:url("../Images/img-locations-background.jpg");
+    display: grid;
+    grid-template-rows: 1fr 2fr 1fr ;
+    justify-items: center;
+    
+    
+}
+.one{
+    display:flex;
+    align-items: flex-end;
+}
+.locHeader h2{
+    margin: 15px;
+}
+.box {
+    width:300px;
+    background-color: black;
+    display: inline-block;
+    justify-items: center;    
+    align-items: center;
+    
+    margin-right: 40px;
+}
+/*----- Footer ----*/
+footer{
+    height:200px;
+    display: wrap;
+    justify-items:center;
+}
+.copyright p {
+    text-align:center;
+    
+}
